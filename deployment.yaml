@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: hello-world
-        image: myapp
+        image: shinjeonghee/myapp
         ports:
         - containerPort: 8080
 
